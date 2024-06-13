@@ -15,12 +15,7 @@ Welcome to the 36640048 wiki!
 <th>web browser</th>
 <th>search engine</th>
 </tr>
-<td>chromes</td>
-<td>googles</td>
-<td>internet elporer</td>
-<td>yahoo</td>
-<td>microsoft edges</td>
-<td>bing<td/td>
+
 <td>safari</td>
 <td>google</td>
 </tr>
